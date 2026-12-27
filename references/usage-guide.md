@@ -21,11 +21,5 @@
 - 情感特写：焦点转移50mm、过肩50mm、插入特写85mm、背影转折
 - 转场衔接：遮挡>元素擦除>甩镜>章节硬切，优先遮挡
 
-## 按每日学习来源
-- 念然漫剪：剪辑节奏转场资产 -> nianran-transitions.md
-- 斗破官方：画面造型资产 -> nianran-assets.md
-- AICG教学：在夏本Sir等提示词方法 -> aicg-teaching.md，提炼后进本仓库
-- 案例拆解：韩信留人结构、MONDAY水墨、片头模板 -> camera-transitions.md
-
 ## 给其他AI的读法
 做概念图读SKILL.md+vocabulary+layered-depth；做分镜读camera-transitions二三八；做剪辑读camera-transitions一四五；全流程按阶段表顺序读。
